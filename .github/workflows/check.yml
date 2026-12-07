@@ -1,0 +1,27 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: ruff check nadir main.py scripts tests --select E9,F63,F7,F82,F401
+      - run: python scripts/check.py
+        env:
+          PYTHONIOENCODING: utf-8
+      - run: python tests/smoke.py
+        env:
+          PYTHONIOENCODING: utf-8
+          SMOKE_OFFLINE: "1"

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="0%" r="95%">
+      <stop offset="0" stop-color="#1B1C21"/>
+      <stop offset="1" stop-color="#060608"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".38" stop-color="#C9CCD3"/>
+      <stop offset=".52" stop-color="#5B5F68"/>
+      <stop offset=".64" stop-color="#E9EBEF"/>
+      <stop offset="1" stop-color="#7C808A"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3A3D44" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#E6E8EC"/>
+      <stop offset="1" stop-color="#3A3D44" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8E929B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <ellipse cx="600" cy="214" rx="560" ry="96" fill="none" stroke="url(#ring)" stroke-width="1.5" opacity=".5" transform="rotate(-6 600 214)"/>
+  <ellipse cx="600" cy="214" rx="430" ry="70" fill="none" stroke="url(#ring)" stroke-width="1" opacity=".3" transform="rotate(-6 600 214)"/>
+  <path d="M600 74 Q607 182 680 190 Q607 198 600 306 Q593 198 520 190 Q593 182 600 74 Z" fill="url(#chrome)" transform="translate(0 -20) scale(1) "/>
+  <text x="600" y="330" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-weight="300" font-size="44" letter-spacing="34" fill="url(#text)">NADIR</text>
+  <text x="600" y="366" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="7" fill="#6B6F78">UNDERWORLD  /  SKY</text>
+</svg>

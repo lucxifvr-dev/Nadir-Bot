@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#1A1B20"/>
+      <stop offset="1" stop-color="#07070A"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".38" stop-color="#C9CCD3"/>
+      <stop offset=".52" stop-color="#5B5F68"/>
+      <stop offset=".64" stop-color="#E9EBEF"/>
+      <stop offset="1" stop-color="#7C808A"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E727B"/>
+      <stop offset=".45" stop-color="#F4F5F7"/>
+      <stop offset="1" stop-color="#4A4D55"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256 262) rotate(-18)">
+    <ellipse rx="196" ry="62" fill="none" stroke="url(#ring)" stroke-width="7" opacity=".55"/>
+  </g>
+  <path d="M256 52 Q270 244 410 262 Q270 280 256 472 Q242 280 102 262 Q242 244 256 52 Z" fill="url(#chrome)"/>
+  <g transform="translate(256 262) rotate(-18)">
+    <path d="M-196 0 A196 62 0 0 0 196 0" fill="none" stroke="url(#ring)" stroke-width="7"/>
+  </g>
+</svg>

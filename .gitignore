@@ -1,0 +1,20 @@
+# secretos
+.env
+
+# entorno
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# datos en tiempo de ejecución
+
+# sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+legacy/
+data/*
+!data/.gitkeep
+.ruff_cache/
